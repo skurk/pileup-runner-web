@@ -1,10 +1,14 @@
 # Pileup-Runner-Web
 
-A web alternative to the fantastic CW training tool &quot;Pileup Runner&quot;.
+A web version of the addictive CW pileup training tool &quot;Pileup Runner&quot;.
 
 ## Screenshot
 
 ![Screenshot](https://github.com/skurk/pileup-runner-web/blob/main/screenshot.png?raw=true)
+
+## Try & play
+
+[Click here to play](https://raw.githack.com/skurk/pileup-runner-web/refs/heads/main/index.html)
 
 ## Status
 
